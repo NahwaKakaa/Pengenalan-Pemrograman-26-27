@@ -65,8 +65,8 @@ program.exe      # Windows
 - Modul 9 Program 4, Program 3, Evaluasi 3, dan Evaluasi 5: jumlah data tidak dibatasi di modul, sedangkan array butuh ukuran tetap. Dipakai batas maksimal 50.
 - Modul 9 Evaluasi 6: dibuat langsung versi akhir dengan pilihan switch-case (geser ke kanan / ke kiri), yang sudah mencakup tahap geser ke kanan.
 - Modul 10 Program 3 dan 4: semua data diinput lewat menu 1 (Input Data). Menu lain menampilkan pesan "Data belum diinput" jika dipilih sebelum ada data.
-- Modul 10 Evaluasi: modul baru memuat 3 soal (tabel penilaiannya menyebut 6), jadi yang dikerjakan 3 soal yang tertulis. Semua data diinput pengguna karena modul tidak memberi data contoh.
+- Modul 10 Evaluasi: berisi 6 soal (soal 4-6 ada di halaman berikutnya pada modul). Semua data diinput pengguna karena modul tidak memberi data contoh. Soal 4 memulai denah dengan semua kursi kosong; input baris 0 untuk selesai. Soal 6 memakai nama Produk A-D dan bulan Januari-Juni.
 - Modul 11 Program 3: untuk "Saya belajar C++ 2026" program menghasilkan vokal 5 dan konsonan 7. Contoh di modul menulis 6 dan 6, tetapi hitungan yang benar adalah vokal a-a-e-a-a dan konsonan S-y-b-l-j-r-C.
 - Modul 11 Evaluasi 2: untuk "Saya Belajar Bahasa C++" dan huruf 'a' program menghasilkan 7 (contoh di modul menulis 5).
 - Modul 11 Evaluasi 3 dan 7: pemeriksaan palindrom dan pencarian huruf tidak membedakan huruf besar dan kecil. Evaluasi 7 dibatasi maksimal 20 kata.
-- Modul 11 Evaluasi 6 (gol tim, array 2D) dikerjakan di folder Modul 11 sesuai letaknya di modul.
+- Modul 11 Evaluasi 6 (gol tim, array 2D) sama dengan Modul 10 Evaluasi 5; di Modul 11 tertulis dengan awalan "Contoh:". File-nya ada di kedua folder. Tabel "Aturan Penilaian" Evaluasi 11 juga sama dengan milik Modul 10.

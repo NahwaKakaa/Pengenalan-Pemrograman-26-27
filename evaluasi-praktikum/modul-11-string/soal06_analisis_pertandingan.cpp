@@ -1,4 +1,5 @@
 // Evaluasi Modul 11 - Soal 6: Analisis Hasil Pertandingan
+// (Soal ini sama dengan Evaluasi Modul 10 nomor 5; di modul 11 tertulis dengan awalan "Contoh:".)
 // Array 2D gol[4][3] : baris = tim, kolom = pertandingan
 // Menampilkan jumlah gol setiap tim (function hitungTotalGol()), rata-rata gol
 // per pertandingan, tim dengan total gol tertinggi, dan jumlah pertandingan
