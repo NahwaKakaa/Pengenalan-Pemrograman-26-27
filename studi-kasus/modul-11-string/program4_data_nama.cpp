@@ -1,14 +1,7 @@
 // Modul 11 - Program 4: Pengolahan Data Nama Menggunakan Array dan String
-// - Maksimal 10 nama disimpan di string nama[10], diinput dengan for + getline()
-// - Function: hitungKarakter(), mengandungKata() (memakai find()), ambilTigaAwal()
-// - Menampilkan tabel nama, jumlah karakter, 3 karakter awal; lalu mencari nama
-//   yang mengandung kata tertentu dan menghitung jumlahnya
 #include <iostream>
-#include <iomanip>
 #include <string>
 using namespace std;
-
-const int MAKS = 10;
 
 int hitungKarakter(string nama)
 {
@@ -27,45 +20,33 @@ string ambilTigaAwal(string nama)
 
 int main()
 {
-    string nama[MAKS];
+    string nama[10];
     int n;
 
-    cout << "Jumlah mahasiswa : ";
+    cout << "Jumlah mahasiswa (maks 10) : ";
     cin >> n;
-    while (n < 1 || n > MAKS)
-    {
-        cout << "Jumlah harus 1 - " << MAKS << ". Ulangi : ";
-        cin >> n;
-    }
     cin.ignore();
 
-    cout << endl;
     for (int i = 0; i < n; i++)
     {
         cout << "Nama ke-" << i + 1 << " : ";
         getline(cin, nama[i]);
     }
 
-    cout << "\n=================================================" << endl;
-    cout << "                 DATA MAHASISWA" << endl;
-    cout << "=================================================" << endl;
-    cout << left << setw(5) << "No" << setw(22) << "Nama" << setw(11) << "Karakter" << "3 Karakter Awal" << endl;
-    cout << "-------------------------------------------------" << endl;
+    cout << "\n=== DATA MAHASISWA ===" << endl;
     for (int i = 0; i < n; i++)
     {
-        cout << left << setw(5) << i + 1 << setw(22) << nama[i]
-             << setw(11) << hitungKarakter(nama[i]) << ambilTigaAwal(nama[i]) << endl;
+        cout << i + 1 << ". " << nama[i]
+             << " | Karakter: " << hitungKarakter(nama[i])
+             << " | 3 Karakter Awal: " << ambilTigaAwal(nama[i]) << endl;
     }
-    cout << "=================================================" << endl;
 
     string kata;
     cout << "\nMasukkan kata yang dicari : ";
     getline(cin, kata);
 
     int ditemukan = 0;
-    cout << "\n================================" << endl;
-    cout << "         HASIL PENCARIAN" << endl;
-    cout << "================================" << endl;
+    cout << "\n=== HASIL PENCARIAN ===" << endl;
     for (int i = 0; i < n; i++)
     {
         if (mengandungKata(nama[i], kata))
@@ -74,11 +55,7 @@ int main()
             ditemukan++;
         }
     }
-    if (ditemukan == 0)
-        cout << "Tidak ada nama yang mengandung \"" << kata << "\"" << endl;
-
     cout << "\nJumlah ditemukan : " << ditemukan << endl;
-    cout << "================================" << endl;
 
     return 0;
 }

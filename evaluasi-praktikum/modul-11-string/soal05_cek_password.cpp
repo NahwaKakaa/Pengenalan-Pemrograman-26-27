@@ -1,60 +1,54 @@
 // Evaluasi Modul 11 - Soal 5: Pemeriksaan Password
-// Ketentuan (masing-masing diperiksa oleh function terpisah):
-//   - minimal 8 karakter
-//   - minimal satu huruf besar
-//   - minimal satu huruf kecil
-//   - minimal satu angka
-// Perulangan memeriksa setiap karakter pada string.
+// Setiap ketentuan diperiksa oleh function terpisah.
 #include <iostream>
 #include <string>
 using namespace std;
 
-bool cekPanjang(string password)
+bool cekPanjang(string pw)
 {
-    return password.length() >= 8;
+    return pw.length() >= 8;
 }
 
-bool cekHurufBesar(string password)
+bool cekHurufBesar(string pw)
 {
-    for (int i = 0; i < (int)password.length(); i++)
-        if (password[i] >= 'A' && password[i] <= 'Z')
+    for (int i = 0; i < pw.length(); i++)
+        if (pw[i] >= 'A' && pw[i] <= 'Z')
             return true;
     return false;
 }
 
-bool cekHurufKecil(string password)
+bool cekHurufKecil(string pw)
 {
-    for (int i = 0; i < (int)password.length(); i++)
-        if (password[i] >= 'a' && password[i] <= 'z')
+    for (int i = 0; i < pw.length(); i++)
+        if (pw[i] >= 'a' && pw[i] <= 'z')
             return true;
     return false;
 }
 
-bool cekAngka(string password)
+bool cekAngka(string pw)
 {
-    for (int i = 0; i < (int)password.length(); i++)
-        if (password[i] >= '0' && password[i] <= '9')
+    for (int i = 0; i < pw.length(); i++)
+        if (pw[i] >= '0' && pw[i] <= '9')
             return true;
     return false;
 }
 
 int main()
 {
-    string password;
+    string pw;
 
     cout << "Password        : ";
-    getline(cin, password);
+    getline(cin, pw);
 
-    bool panjang = cekPanjang(password);
-    bool besar = cekHurufBesar(password);
-    bool kecil = cekHurufKecil(password);
-    bool angka = cekAngka(password);
+    cout << "\nPanjang cukup   : " << (cekPanjang(pw) ? "Ya" : "Tidak") << endl;
+    cout << "Huruf besar     : " << (cekHurufBesar(pw) ? "Ada" : "Tidak Ada") << endl;
+    cout << "Huruf kecil     : " << (cekHurufKecil(pw) ? "Ada" : "Tidak Ada") << endl;
+    cout << "Angka           : " << (cekAngka(pw) ? "Ada" : "Tidak Ada") << endl;
 
-    cout << "\nPanjang cukup   : " << (panjang ? "Ya" : "Tidak") << endl;
-    cout << "Huruf besar     : " << (besar ? "Ada" : "Tidak Ada") << endl;
-    cout << "Huruf kecil     : " << (kecil ? "Ada" : "Tidak Ada") << endl;
-    cout << "Angka           : " << (angka ? "Ada" : "Tidak Ada") << endl;
-    cout << "Status Password : " << (panjang && besar && kecil && angka ? "VALID" : "TIDAK VALID") << endl;
+    if (cekPanjang(pw) && cekHurufBesar(pw) && cekHurufKecil(pw) && cekAngka(pw))
+        cout << "Status Password : VALID" << endl;
+    else
+        cout << "Status Password : TIDAK VALID" << endl;
 
     return 0;
 }

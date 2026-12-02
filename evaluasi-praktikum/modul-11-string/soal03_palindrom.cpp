@@ -1,6 +1,4 @@
 // Evaluasi Modul 11 - Soal 3: Memeriksa Palindrom
-// Function bool cekPalindrom() membandingkan karakter dari depan dan belakang.
-// Perbandingan tidak membedakan huruf besar dan kecil (Katak tetap palindrom).
 #include <iostream>
 #include <string>
 #include <cctype>

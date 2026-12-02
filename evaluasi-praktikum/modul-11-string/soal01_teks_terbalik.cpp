@@ -1,20 +1,19 @@
-// Evaluasi Modul 11 - Soal 1: Membalik Teks
-// Perulangan membaca karakter dari indeks terakhir ke indeks pertama.
-// Contoh: KOMPUTER -> RETUPMOK
+// Evaluasi Modul 11 - Soal 1: Membalik Teks (KOMPUTER -> RETUPMOK)
 #include <iostream>
 #include <string>
 using namespace std;
 
 int main()
 {
-    string teks, hasil = "";
+    string teks;
 
     cout << "Input  : ";
     getline(cin, teks);
 
-    for (int i = (int)teks.length() - 1; i >= 0; i--)
-        hasil += teks[i];
+    cout << "Output : ";
+    for (int i = teks.length() - 1; i >= 0; i--)
+        cout << teks[i];
+    cout << endl;
 
-    cout << "Output : " << hasil << endl;
     return 0;
 }
